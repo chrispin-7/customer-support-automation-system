@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs
+bert_out/
+optimizer.pt
+scheduler.pt
+trainer_state.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/
+
+# Environment
+.env
+venv/
+.env/
+
+# Logs
+*.log
+
+# Project-specific exclusions
+data_out/
+models/distilbert_ticket_classifier/training_args.bin
+
