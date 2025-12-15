@@ -55,3 +55,10 @@ This ensures reliability, explainability, and safety.
 - Runtime device information
 
 ---
+##  Application Screenshots
+
+### Ticket Submission (Initial State)
+![Ticket Submission Empty](screenshots/ticket_submission_empty.png)
+
+### Ticket Analysis Result
+![Ticket Submission Result](screenshots/ticket_submission_result.png)
